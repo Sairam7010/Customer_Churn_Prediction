@@ -1,0 +1,25 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges
+SIM-91-0000,Female,0,No,Yes,52,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,No,Month-to-month,Yes,Bank transfer (automatic),83.0,3897.94
+SIM-91-0001,Male,0,No,Yes,44,No,No phone service,Fiber optic,No,No,Yes,Yes,No,No,One year,No,Credit card (automatic),73.59,3265.58
+SIM-91-0002,Male,0,Yes,No,70,No,No phone service,Fiber optic,Yes,No,No,No,Yes,Yes,One year,Yes,Bank transfer (automatic),81.59,5233.83
+SIM-91-0003,Female,0,Yes,Yes,31,No,No phone service,Fiber optic,No,Yes,Yes,No,No,Yes,Month-to-month,Yes,Electronic check,81.6,2338.53
+SIM-91-0004,Male,0,Yes,Yes,44,Yes,No,DSL,No,No,No,No,No,No,Month-to-month,Yes,Electronic check,42.34,1736.05
+SIM-91-0005,Female,0,No,No,54,No,No phone service,DSL,No,No,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,60.56,3383.88
+SIM-91-0006,Female,1,No,Yes,41,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),22.2,862.97
+SIM-91-0007,Male,0,Yes,No,54,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes,One year,Yes,Electronic check,85.25,4768.61
+SIM-91-0008,Female,0,Yes,No,71,No,No phone service,DSL,Yes,No,No,No,Yes,No,Two year,Yes,Bank transfer (automatic),55.5,3692.85
+SIM-91-0009,Female,0,No,No,40,Yes,No,Fiber optic,No,No,No,Yes,No,Yes,Two year,No,Electronic check,80.76,3150.63
+SIM-91-0010,Male,0,Yes,Yes,39,Yes,No,DSL,Yes,No,No,Yes,No,Yes,Month-to-month,No,Electronic check,64.42,2658.33
+SIM-91-0011,Female,0,Yes,Yes,56,Yes,Yes,Fiber optic,No,Yes,No,No,No,Yes,Month-to-month,Yes,Mailed check,82.23,4391.45
+SIM-91-0012,Female,0,No,No,3,No,No phone service,DSL,Yes,No,Yes,Yes,Yes,Yes,One year,No,Mailed check,70.06,197.78
+SIM-91-0013,Male,0,No,Yes,45,No,No phone service,Fiber optic,No,No,No,No,Yes,No,One year,No,Bank transfer (automatic),72.18,3401.09
+SIM-91-0014,Female,0,No,No,55,No,No phone service,Fiber optic,Yes,No,Yes,Yes,No,Yes,Two year,No,Credit card (automatic),84.17,4665.22
+SIM-91-0015,Female,0,Yes,No,4,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,27.42,117.2
+SIM-91-0016,Male,1,No,Yes,71,No,No phone service,Fiber optic,No,No,No,No,No,Yes,Month-to-month,No,Credit card (automatic),77.0,5334.3
+SIM-91-0017,Male,0,Yes,No,49,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,25.4,1339.97
+SIM-91-0018,Male,0,Yes,No,50,No,No phone service,DSL,No,No,Yes,Yes,Yes,No,Month-to-month,No,Electronic check,62.31,2850.43
+SIM-91-0019,Female,0,Yes,No,34,No,No phone service,Fiber optic,No,No,Yes,No,Yes,Yes,One year,No,Bank transfer (automatic),81.03,2762.72
+SIM-91-0020,Male,0,No,No,53,No,No phone service,Fiber optic,Yes,Yes,No,No,Yes,Yes,Month-to-month,No,Credit card (automatic),89.92,4784.32
+SIM-91-0021,Male,0,No,Yes,58,No,No phone service,DSL,No,Yes,No,Yes,Yes,Yes,One year,No,Credit card (automatic),64.57,3573.12
+SIM-91-0022,Male,1,Yes,Yes,50,Yes,No,DSL,Yes,Yes,Yes,No,No,No,Month-to-month,No,Credit card (automatic),57.39,2764.09
+SIM-91-0023,Female,0,No,No,26,No,No phone service,DSL,Yes,Yes,No,No,No,No,Two year,No,Electronic check,52.31,1232.84

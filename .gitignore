@@ -1,7 +1,11 @@
-
-.streamlit/secrets.toml
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
 .venv/
 venv/
+__pycache__/
+.streamlit/secrets.toml
+.env*
+*.pkl
+*.joblib
+*.csv
+!sample_accounts.csv
+
+*.sqlite3*
